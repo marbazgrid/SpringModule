@@ -1,0 +1,5 @@
+com/internship/spring/DirtyContextDemoTest.class
+com/internship/spring/BookServiceIntegrationTest.class
+com/internship/spring/BookControllerIntegrationTest.class
+com/internship/spring/SpringModuleApplicationTests.class
+com/internship/spring/PropertiesInjectionTest.class

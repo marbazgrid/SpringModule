@@ -1,0 +1,75 @@
+{
+  "groups": [
+    {
+      "name": "app",
+      "type": "com.internship.spring.config.AppProperties",
+      "sourceType": "com.internship.spring.config.AppProperties"
+    },
+    {
+      "name": "app.greeting",
+      "type": "com.internship.spring.config.AppProperties$Greeting",
+      "sourceType": "com.internship.spring.config.AppProperties",
+      "sourceMethod": "getGreeting()"
+    },
+    {
+      "name": "app.profile",
+      "type": "com.internship.spring.config.AppProperties$Profile",
+      "sourceType": "com.internship.spring.config.AppProperties",
+      "sourceMethod": "getProfile()"
+    },
+    {
+      "name": "app.spel",
+      "type": "com.internship.spring.config.AppProperties$Spel",
+      "sourceType": "com.internship.spring.config.AppProperties",
+      "sourceMethod": "getSpel()"
+    }
+  ],
+  "properties": [
+    {
+      "name": "app.description",
+      "type": "java.lang.String",
+      "sourceType": "com.internship.spring.config.AppProperties"
+    },
+    {
+      "name": "app.features",
+      "type": "java.util.List<java.lang.String>",
+      "sourceType": "com.internship.spring.config.AppProperties"
+    },
+    {
+      "name": "app.greeting.message",
+      "type": "java.lang.String",
+      "sourceType": "com.internship.spring.config.AppProperties$Greeting"
+    },
+    {
+      "name": "app.greeting.prefix",
+      "type": "java.lang.String",
+      "sourceType": "com.internship.spring.config.AppProperties$Greeting"
+    },
+    {
+      "name": "app.name",
+      "type": "java.lang.String",
+      "sourceType": "com.internship.spring.config.AppProperties"
+    },
+    {
+      "name": "app.profile.database",
+      "type": "java.lang.String",
+      "sourceType": "com.internship.spring.config.AppProperties$Profile"
+    },
+    {
+      "name": "app.profile.name",
+      "type": "java.lang.String",
+      "sourceType": "com.internship.spring.config.AppProperties$Profile"
+    },
+    {
+      "name": "app.spel.items",
+      "type": "java.lang.String",
+      "sourceType": "com.internship.spring.config.AppProperties$Spel"
+    },
+    {
+      "name": "app.version",
+      "type": "java.lang.String",
+      "sourceType": "com.internship.spring.config.AppProperties"
+    }
+  ],
+  "hints": []
+}
